@@ -37,3 +37,5 @@ Do đó ta cần có các kho dữ liệu sau:
 
 ## Thiết kế hệ thống
  ![](https://lh5.googleusercontent.com/CyS6itEJ4o7ravaJrglPfhtQmA4n1C8PRuyd7c76oa33l21fKfBC90DQh6YFnhT9_cUWuKgcFutB2qU=w1920-h948-rw)
+
+Tài liệu này được tạo bởi [Nguyễn Đức Tiến], phiên bản 1.0.
