@@ -8,10 +8,20 @@ Chức năng chuyên sâu về mặt quản lý là thống kê, tìm kiếm, th
 Do đó ta cần có các kho dữ liệu sau:
 
 •	Account ( UserName, DisplayName, PassWord, Type) , để quản lý tài khoản đăng nhập sử dụng.
+
+
 •	TableFood ( id, name, status ) , để quản lí tình trạng bàn, hỗ trợ chuyển bàn.
+
+
 •	Food ( id, name, idCategory, price ) , để quản lý món ăn, đồ uống.
+
+
 •	FoodCategory ( id, name ) ,  để quản lý danh mục các món.
+
+
 •	Bill ( id, DateCheckIn, DateCheckOut , idTable, status ) , để quản lý thời gian vào ra của khách, bàn khách ngồi, tình trạng hóa đơn.
+
+
 •	BillInfo ( id, idBill, idFood, count ) , để quản lý thông tin chi tiết của hóa đơn khi thanh toán.
 
 
