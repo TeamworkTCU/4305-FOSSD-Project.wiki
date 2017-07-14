@@ -1,1 +1,0 @@
-Chào mừng đến với bộ thư viện Wiki của nhóm chúng tôi. 
