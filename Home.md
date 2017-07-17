@@ -2,5 +2,6 @@
 # Chào mừng đến với Wiki Cà Phê Tôm Tép
 
 ## Thông tin iên hệ:
-Nguyễn Đức Tiến | 0948.278.451 | ductien96.vn@gmail.com
-Trịnh Đình Phúc | 01688.890.093 | phuccoi996@gmail.com
+* Nguyễn Đức Tiến | 0948.278.451 | ductien96.vn@gmail.com
+
+* Trịnh Đình Phúc | 01688.890.093 | phuccoi996@gmail.com
